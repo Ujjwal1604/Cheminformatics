@@ -1,0 +1,4 @@
+Solvent_Name,Dielectric_epsilon,Kamlet_Taft_alpha
+ACN,200,0.19
+MeOH,epsilon=24,0.93
+THF,7.58,

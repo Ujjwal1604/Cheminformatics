@@ -1,0 +1,6 @@
+Nucleophile_Name,pKaH_acid_conjugate,HOMO_energy_eV,Steric_parameter_V,HSAB_Class
+Piperidine,11.2,-3.0,2.0,N-nucleophile
+Dimedone ,9.0,-5.9,2.5,N-type
+Thiophenol,6.6,-5.2,1.8,S-nucleophile
+Aniline,4.6,-5.7,2.1,N-nucleophile
+Malononitrile,11.0,-5.3,1.7,C-nucleophile

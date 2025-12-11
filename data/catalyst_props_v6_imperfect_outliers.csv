@@ -1,0 +1,5 @@
+Catalyst_Name,Catalyst_Type,Acid_Scale_Value
+Yb(OTf)3,Lewis_Acid,10.0
+DABCO,Organic_Base,-1.2
+TFA ,Brønsted-Acid,
+Catalyst-Free,Neutral,0.0
